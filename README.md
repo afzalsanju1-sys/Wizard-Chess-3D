@@ -1,3 +1,5 @@
+<img width="1827" height="922" alt="image" src="https://github.com/user-attachments/assets/e5860510-e042-4150-bb4b-b662333b2cca" />
+
 # Wizard Chess 3D
 
 An interactive 3D Gothic Cathedral Wizard Chess web application built with React, TypeScript, Vite, and Three.js. Play single-player chess against an AI opponent on an ornate stone altar surrounded by flickering fire braziers, sculpted stone pieces, cinematic capture duels, stone-shatter debris physics, and a dramatic checkmate king-fall sequence.
